@@ -75,7 +75,7 @@ covid_analisys/
 ```bash
 git clone https://github.com/Paianou/covid_analisys.git
 cd covid_analisys
-pip install pandas matplotlib
+pip install -r requirements.txt
 ```
 
 Baixe os CSVs em [kaggle.com/datasets/taweilo/brazil-covid19-dataset](https://www.kaggle.com/datasets/taweilo/brazil-covid19-dataset) e coloque em `data/raw/` antes de rodar:
@@ -98,7 +98,7 @@ python eda_corona.py
 - [ ] Salvar os gráficos gerados em `outputs/figures/` com `plt.savefig()`
 - [ ] Calcular e documentar taxa de mortalidade por estado
 - [ ] Cruzar com dados de população para taxa por 100 mil habitantes
-- [ ] Adicionar `requirements.txt`
+- [x] Adicionar `requirements.txt`
 - [ ] Construir dashboard no Power BI a partir dos dados de `data/processed/`
 
 ---
